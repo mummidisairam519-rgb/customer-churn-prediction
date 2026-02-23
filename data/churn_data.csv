@@ -1,0 +1,9 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,InternetService,Churn
+C001,1,29.85,29.85,Month-to-month,DSL,Yes
+C002,34,56.95,1889.5,One year,Fiber optic,No
+C003,2,53.85,108.15,Month-to-month,DSL,Yes
+C004,45,42.30,1840.75,Two year,Fiber optic,No
+C005,8,70.70,561.15,Month-to-month,DSL,Yes
+C006,22,89.10,1960.90,One year,Fiber optic,No
+C007,10,29.75,301.90,Month-to-month,DSL,Yes
+C008,60,99.65,5990.50,Two year,Fiber optic,No
